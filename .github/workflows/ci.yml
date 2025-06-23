@@ -20,7 +20,7 @@ jobs:
         python-version: ["3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@f94ec6bedd8674c4426838e6b50417d36b6ab231  # v5.3.1
+      - uses: astral-sh/setup-uv@445689ea25e0de0a23313031f5fe577c74ae45a1  # v6.3.0
         id: setup-uv
         with:
           enable-cache: true
