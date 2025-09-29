@@ -26,7 +26,7 @@ jobs:
           enable-cache: true
           cache-suffix: ${{ matrix.python-version }}
       - name: Cache pre-commit
-        uses: actions/cache@d4323d4df104b026a6aa633fdb11d772146be0bf  # v4.2.2
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830  # v4.3.0
         with:
           path: ~/.cache/pre-commit
           key: pre-commit-|${{ matrix.python-version }}|${{ hashFiles('.pre-commit-config.yaml') }}
